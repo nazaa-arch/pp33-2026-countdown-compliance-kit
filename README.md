@@ -1,5 +1,7 @@
 # PP 33/2026 30-Day Countdown Compliance Kit
 
+[![CI](https://github.com/nazaa-arch/pp33-2026-countdown-compliance-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/nazaa-arch/pp33-2026-countdown-compliance-kit/actions/workflows/ci.yml) ![Update](https://img.shields.io/badge/label-update%20%7C%202026--12--19-2ea44f) ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
 An interactive compliance gap checklist, readiness scorer, and 30-day remediation sprint planner designed to help Indonesian startups prepare for **PP 33/2026** and **UU PDP (Law No. 27/2022)** enforcement on **16 January 2027 (WIB / UTC+7)**.
 
 Includes both:
