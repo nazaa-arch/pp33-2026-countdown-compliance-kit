@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "pp33-2026-countdown-compliance-kit"
-version = "0.1.0"
+version = "1.0.0"
 description = "Interactive 30-day countdown compliance gap checklist for Indonesia PP 33/2026 & UU PDP."
 readme = "README.md"
 license = { text = "MIT" }

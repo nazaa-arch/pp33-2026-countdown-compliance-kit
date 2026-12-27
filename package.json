@@ -1,6 +1,6 @@
 {
   "name": "pp33-2026-countdown-compliance-kit",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "private": true,
   "description": "Interactive Next.js compliance gap checklist preparing startups for Indonesia PP 33/2026 enforcement (16 Jan 2027).",
   "scripts": {
